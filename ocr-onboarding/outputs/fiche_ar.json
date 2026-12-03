@@ -1,0 +1,33 @@
+{
+  "document": "fiche_ar.png",
+  "langue_detectee": "ar",
+  "nom_entreprise": "شركة النخيل للحلول الرقمية",
+  "matricule_fiscal": "1593846P/B/M/000",
+  "adresse": "15 نهج الطاهر صفر، عمارة الأمل، 4000 سوسة",
+  "details": {
+    "nom_entreprise": {
+      "confiance": 0.92,
+      "methode": "libellé",
+      "libelle_detecte": "التسمية الاجتماعية"
+    },
+    "matricule_fiscal": {
+      "confiance": 0.92,
+      "methode": "libellé",
+      "libelle_detecte": "المعرف الجبائي",
+      "format_valide": true,
+      "corrige": false
+    },
+    "adresse": {
+      "confiance": 0.859,
+      "methode": "libellé",
+      "libelle_detecte": "عنوان المقر الاجتماعي"
+    }
+  },
+  "meta": {
+    "modele_tesseract": "ara+eng",
+    "part_caracteres_arabes": 0.907,
+    "angle_redressement": -0.1,
+    "mots_relus_arabe": 1,
+    "duree_s": 2.44
+  }
+}

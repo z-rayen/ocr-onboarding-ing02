@@ -1,0 +1,33 @@
+{
+  "document": "fiche_fr.png",
+  "langue_detectee": "fr",
+  "nom_entreprise": "OLIVÉA DIGITAL SERVICES SARL",
+  "matricule_fiscal": "1847293K/A/M/000",
+  "adresse": "27 Rue Ibn Khaldoun, Immeuble Yasmine, 2ème étage, 1002 Tunis Belvédère",
+  "details": {
+    "nom_entreprise": {
+      "confiance": 0.95,
+      "methode": "libellé",
+      "libelle_detecte": "Dénomination sociale"
+    },
+    "matricule_fiscal": {
+      "confiance": 0.91,
+      "methode": "libellé",
+      "libelle_detecte": "Matricule fiscal",
+      "format_valide": true,
+      "corrige": false
+    },
+    "adresse": {
+      "confiance": 0.951,
+      "methode": "libellé",
+      "libelle_detecte": "Adresse du siège social"
+    }
+  },
+  "meta": {
+    "modele_tesseract": "fra+eng",
+    "part_caracteres_arabes": 0.0,
+    "angle_redressement": -0.3,
+    "mots_relus_arabe": 0,
+    "duree_s": 1.06
+  }
+}
